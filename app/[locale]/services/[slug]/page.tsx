@@ -158,7 +158,7 @@ export default async function ServiceDetailPage({
         {/* Google Review & FIDI Affiliations in Dark Navy Wrapper */}
         <div className="flex w-full justify-center items-center gap-4 bg-navy p-4 sm:p-5 rounded-2xl shadow-md mb-6">
           <GoogleReviewCard
-            reviewUrl="https://share.google/YwXo78vg3b4wYjBGE"
+            reviewUrl="https://www.google.com/maps/search/?api=1&query=CARGOTRACK+RELOCATIONS&query_place_id=ChIJAVlmYZIFLz4R-9YA16zxkmc"
             isAr={isAr}
           />
           <FidiAffiliationsCard
