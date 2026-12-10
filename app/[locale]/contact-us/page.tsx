@@ -14,38 +14,47 @@ import {
   Building2,
 } from "lucide-react";
 import { QuoteForm } from "@/app/modules/HeroSection/QuoteForm";
+import { BRANCHES_DATA } from "@/lib/branches-data";
 
-const BRANCH_HUBS = [
-  {
-    cityEn: "Jeddah Branch & Operations",
-    cityAr: "جدة (المكتب الرئيسي)",
-    addressEn: "KHALID BIN ALWALEED STREET, Door Number 213B, Jeddah 22234",
-    addressAr: "شارع خالد بن الوليد، مبنى رقم 213B، جدة 22234",
-    telephones: ["+966596929917", "+966590967593"],
-    emails: ["info@cargotrack.co", "wafa.kamil@cargotrack.co"],
-  },
-  {
-    cityEn: "Riyadh Branch & Operations",
-    cityAr: "فرع وعمليات الرياض",
-    addressEn: "Logistics Hub & Relocation Services, Riyadh, Saudi Arabia",
-    addressAr:
-      "مركز العمليات اللوجستية ونقل الأثاث، الرياض، المملكة العربية السعودية",
-    telephones: ["+966580593809", "+966597480313", "+966 55 365 9763"],
-    emails: [
-      "operation@cargotrack.co",
-      "Pricing@cargotrack.co",
-      "enquiry@cargotrack.co",
-    ],
-  },
-  {
-    cityEn: "Dammam Branch & Operations",
-    cityAr: "الدمام / المنطقة الشرقية",
-    addressEn: "Cargo Terminal & Freight Clearing, Dammam, Saudi Arabia",
-    addressAr: "محطة الشحن والتخليص الجمركي، الدمام، المملكة العربية السعودية",
-    telephones: ["+966599380132", "+966597480313"],
-    emails: ["Shiba@cargotrack.co", "Dmm@cargotrack.co"],
-  },
-];
+// const BRANCH_HUBS = [
+//   {
+//     cityEn: "Jeddah Branch & Operations",
+//     cityAr: "جدة (المكتب الرئيسي)",
+//     addressEn: "KHALID BIN ALWALEED STREET, Door Number 213B, Jeddah 22234",
+//     addressAr: "شارع خالد بن الوليد، مبنى رقم 213B، جدة 22234",
+//     telephones: ["+966553659763", "+966596929917", "+966590967593"],
+//     emails: [
+//       "enquiry@cargotrack.co",
+//       "info@cargotrack.co",
+//       "wafa.kamil@cargotrack.co",
+//     ],
+//   },
+//   {
+//     cityEn: "Riyadh Branch & Operations",
+//     cityAr: "فرع وعمليات الرياض",
+//     addressEn: "Logistics Hub & Relocation Services, Riyadh, Saudi Arabia",
+//     addressAr:
+//       "مركز العمليات اللوجستية ونقل الأثاث، الرياض، المملكة العربية السعودية",
+//     telephones: ["+966553659763", "+966580593809", "+966597480313"],
+//     emails: [
+//       "enquiry@cargotrack.co",
+//       "operation@cargotrack.co",
+//       "Pricing@cargotrack.co",
+//     ],
+//   },
+//   {
+//     cityEn: "Dammam Branch & Operations",
+//     cityAr: "الدمام / المنطقة الشرقية",
+//     addressEn: "Cargo Terminal & Freight Clearing, Dammam, Saudi Arabia",
+//     addressAr: "محطة الشحن والتخليص الجمركي، الدمام، المملكة العربية السعودية",
+//     telephones: ["+966553659763", "+966599380132", "+966597480313"],
+//     emails: [
+//       "enquiry@cargotrack.co",
+//       "Shiba@cargotrack.co",
+//       "Dmm@cargotrack.co",
+//     ],
+//   },
+// ];
 
 export async function generateMetadata({
   params,
@@ -72,6 +81,15 @@ export default async function ContactPage({
 }) {
   const { locale } = await params;
   const isAr = locale === "ar";
+
+  const BRANCH_HUBS = Object.values(BRANCHES_DATA).map((branch) => ({
+    cityEn: branch.nameEn,
+    cityAr: branch.nameAr,
+    addressEn: branch.addressEn,
+    addressAr: branch.addressAr,
+    telephones: branch.telephones,
+    emails: branch.emails,
+  }));
 
   // Structured Data Schema for Search Engines
   const contactSchema = {
@@ -159,7 +177,7 @@ export default async function ContactPage({
                 dir="ltr"
                 className="text-sm font-bold text-primary hover:text-navy transition-colors inline-block"
               >
-                +966 55 365 9763
+                +966553659763
               </a>
             </div>
           </div>

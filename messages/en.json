@@ -177,55 +177,51 @@
         "id": "01",
         "title": "Home Shifting Services",
         "description": "End-to-end packing, furniture dismantling and assembly, safe transit, and room-by-room placement for apartments and villas—covering Riyadh, Jeddah, and Dammam locally and major destinations worldwide.",
-        "tags": [
-          "Packing & Assembly",
-          "Safe Transport",
-          "Unpacking & Placement"
-        ],
+        "tags": ["Packing & Assembly", "Safe Transport", "Room-by-Room Setup"],
         "steps": [
           {
-            "title": "Quick Quote or Survey",
-            "detail": "Share your home size or item list to lock in a clear moving plan."
+            "title": "Free Quote or Survey",
+            "detail": "Share your home size or item list to get a clear moving plan and upfront estimate."
           },
           {
-            "title": "Room-by-Room Packing",
-            "detail": "Cartons, bubble wrap, corner guards, and labeled boxes for every room."
+            "title": "Protective Packing",
+            "detail": "Heavy-duty cartons, bubble wrap, corner guards, and clear room labels for every item."
           },
           {
-            "title": "Careful Transit",
-            "detail": "Clean, well-maintained vehicles with balanced loading and protection."
+            "title": "Safe Transit",
+            "detail": "Clean, well-maintained vehicles with balanced loading and protection across the city or abroad."
           },
           {
-            "title": "Unpack & Settle In",
-            "detail": "Furniture reassembled and boxes placed in their matching rooms."
+            "title": "Unpack & Reassemble",
+            "detail": "Furniture reassembled and boxes placed in their matching rooms so you can settle in faster."
           }
         ],
         "highlights": [
           {
             "label": "Apartments & Villas",
-            "detail": "Suited for compact flats, multi-bedroom homes, and family villas."
+            "detail": "Equipped for compact apartments, duplexes, and full family villas."
           },
           {
             "label": "Furniture & Fragiles",
-            "detail": "Wardrobes, beds, appliances, and glassware wrapped and handled with care."
+            "detail": "Beds, wardrobes, appliances, and glassware wrapped and handled with care."
           },
           {
-            "label": "Single-Team Accountability",
-            "detail": "One coordinated crew from packing through setup—no juggling separate vendors."
+            "label": "One Coordinated Crew",
+            "detail": "Handled from start to finish by one team—no juggling separate vendors."
           }
         ],
         "faqs": [
           {
             "q": "Do you handle both packing and furniture assembly?",
-            "a": "Yes. Our crew packs your items, moves them, and reassembles standard household furniture on arrival."
+            "a": "Yes. Our crew packs your items, moves them safely, and reassembles standard household furniture on arrival."
           },
           {
-            "q": "Can you move both apartments and large family villas?",
-            "a": "Yes—we scale crew size, packing materials, and vehicle capacity to match your home size. We have the best Home shifting services near me"
+            "q": "How long does a home move usually take?",
+            "a": "Most local moves within Riyadh, Jeddah, or Dammam are completed within a day, while large villas or intercity and international relocations depend on volume and distance."
           },
           {
-            "q": "Will boxes be placed in the right rooms at delivery?",
-            "a": "Yes. Items are labeled by room and placed in their designated spaces rather than dumped at the door."
+            "q": "How do I get an accurate price for my move?",
+            "a": "Submit the quote form with your pickup and drop-off locations, home size, and any special items, and our team will share a clear, tailored quote."
           }
         ]
       },
@@ -233,11 +229,7 @@
         "id": "02",
         "title": "Packers and Movers Services",
         "description": "Reliable packing with protective materials, balanced loading, secure transit, and organized unloading across Riyadh, Jeddah, and Dammam—plus international shipping worldwide.",
-        "tags": [
-          "Quality Packing",
-          "Careful Loading",
-          "Door-to-Door Movers near me"
-        ],
+        "tags": ["Quality Packing", "Careful Loading", "Door-to-Door Movers"],
         "steps": [
           {
             "title": "Fast Quote or Survey",
@@ -1115,15 +1107,15 @@
     ],
     "branches": [
       {
-        "name": "Jeddah (Head Office)",
+        "name": "Jeddah Branch & Operations",
         "address": "ADVANCE BUSINESS CENTER, KHALID BIN ALWALEED STREET"
       },
       {
-        "name": "Riyadh",
+        "name": "Riyadh Branch & Operations",
         "address": "7027 Al-Iqdam, Al Mashael, Near, Riyadh 14322, Saudi Arabia"
       },
       {
-        "name": "Dammam",
+        "name": "Dammam Branch & Operations",
         "address": "5600 1st Street, Al Zoabi Tower, Prince Mohammed Bin Fahd Road, Dammam 32241, Saudi Arabia"
       }
     ],

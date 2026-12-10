@@ -20,25 +20,26 @@ import {
 } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
 import { sendGAEvent } from "@next/third-parties/google";
+import { BRANCHES_DATA } from "@/lib/branches-data";
 
-const BRANCH_CONTACT_DETAILS = [
-  {
-    telephones: ["+966596929917", "+966590967593"],
-    emails: ["info@cargotrack.co", "wafa.kamil@cargotrack.co"],
-  },
-  {
-    telephones: ["+966580593809", "+966597480313", "+966553659763"],
-    emails: [
-      "operation@cargotrack.co",
-      "Pricing@cargotrack.co",
-      "enquiry@cargotrack.co",
-    ],
-  },
-  {
-    telephones: ["+966599380132", "+966597480313"],
-    emails: ["Shiba@cargotrack.co", "Dmm@cargotrack.co"],
-  },
-];
+// const BRANCH_CONTACT_DETAILS = [
+//   {
+//     telephones: ["+966596929917", "+966590967593"],
+//     emails: ["info@cargotrack.co", "wafa.kamil@cargotrack.co"],
+//   },
+//   {
+//     telephones: ["+966580593809", "+966597480313", "+966553659763"],
+//     emails: [
+//       "operation@cargotrack.co",
+//       "Pricing@cargotrack.co",
+//       "enquiry@cargotrack.co",
+//     ],
+//   },
+//   {
+//     telephones: ["+966599380132", "+966597480313"],
+//     emails: ["Shiba@cargotrack.co", "Dmm@cargotrack.co"],
+//   },
+// ];
 
 const QUICK_LINK_KEYS = [
   { key: "home", id: "home", href: "#home" },
@@ -311,6 +312,12 @@ export const FooterSection = () => {
               {[0, 1, 2].map((idx) => {
                 const name = t(`branches.${idx}.name`);
                 const address = t(`branches.${idx}.address`);
+                const BRANCH_CONTACT_DETAILS = Object.values(BRANCHES_DATA).map(
+                  (branch) => ({
+                    telephones: branch.telephones,
+                    emails: branch.emails,
+                  }),
+                );
                 const contacts = BRANCH_CONTACT_DETAILS[idx];
 
                 return (

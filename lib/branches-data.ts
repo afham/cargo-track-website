@@ -24,7 +24,7 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
   jeddah: {
     id: "jeddah",
     slug: "jeddah",
-    nameEn: "Jeddah (Head Office)",
+    nameEn: "Jeddah Branch ",
     nameAr: "جدة (المكتب الرئيسي)",
     roleEn: "Global Marine & Seaport Gateway",
     roleAr: "البوابة البحرية واللوجستية الدولية",
@@ -36,8 +36,12 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
       "Khalid Bin Alwaleed Street, Door Number 213B, Jeddah 22234, Saudi Arabia",
     addressAr:
       "شارع خالد بن الوليد، مبنى رقم 213B، جدة 22234، المملكة العربية السعودية",
-    telephones: ["+966596929917", "+966590967593"],
-    emails: ["info@cargotrack.co", "wafa.kamil@cargotrack.co"],
+    telephones: ["+966553659763", "+966596929917", "+966590967593"],
+    emails: [
+      "enquiry@cargotrack.co",
+      "info@cargotrack.co",
+      "wafa.kamil@cargotrack.co",
+    ],
     featuresEn: [
       "Direct seaport access via Jeddah Islamic Port",
       "Full container (FCL) & consolidated (LCL) ocean freight",
@@ -56,7 +60,7 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
   riyadh: {
     id: "riyadh",
     slug: "riyadh",
-    nameEn: "Riyadh Branch & Operations",
+    nameEn: "Riyadh Branch",
     nameAr: "فرع وعمليات الرياض",
     roleEn: "Central Logistics & Cross-Border Hub",
     roleAr: "مركز النقل البري والجوي والترحيل المركزي",
@@ -67,9 +71,9 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
     addressEn: "7027 Al-Iqdam, Al Mashael, Near Riyadh 14322, Saudi Arabia",
     addressAr:
       "7027 طريق الإقدام، حي المشاعل، الرياض 14322، المملكة العربية السعودية",
-    telephones: ["+966583180756", "+966580593809", "+966591545934"],
+    telephones: ["+966553659763", "+966580593809", "+966597480313"],
     emails: [
-      "rashif@cargotrack.co",
+      "enquiry@cargotrack.co",
       "operation@cargotrack.co",
       "Pricing@cargotrack.co",
     ],
@@ -103,8 +107,12 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
       "5600 1st Street, Al Zoabi Tower, Prince Mohammed Bin Fahd Road, Dammam 32241, Saudi Arabia",
     addressAr:
       "5600 الشارع الأول، برج الزعبي، طريق الأمير محمد بن فهد، الدمام 32241، المملكة العربية السعودية",
-    telephones: ["+966599380132", "+966597480313"],
-    emails: ["Shiba@cargotrack.co", "Dmm@cargotrack.co"],
+    telephones: ["+966553659763", "+966599380132", "+966597480313"],
+    emails: [
+      "enquiry@cargotrack.co",
+      "Shiba@cargotrack.co",
+      "Dmm@cargotrack.co",
+    ],
     featuresEn: [
       "King Abdulaziz Port seaport customs & transit clearances",
       "Fast GCC cross-border road trucking to Bahrain, UAE & Kuwait",

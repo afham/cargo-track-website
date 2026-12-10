@@ -4,7 +4,7 @@ import React, { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronUp, FileText } from "lucide-react";
+import { ChevronUp, FileText, Phone } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { sendGAEvent } from "@next/third-parties/google";
 
@@ -65,6 +65,15 @@ export const FloatingActionButtons = () => {
     });
   }, [locale]);
 
+  const trackPhoneCall = useCallback(() => {
+    sendGAEvent("event", "click_to_call", {
+      method: "phone",
+      button_location: "floating_action_bar",
+      phone_number: CONTACT_INFO.cleanPhone,
+      locale,
+    });
+  }, [locale]);
+
   const trackQuoteClick = useCallback(() => {
     sendGAEvent("event", "click_free_quote", {
       button_location: "floating_action_bar",
@@ -73,7 +82,9 @@ export const FloatingActionButtons = () => {
   }, [locale]);
 
   const whatsappUrl = `https://wa.me/${CONTACT_INFO.cleanPhone}?text=${encodeURIComponent(CONTACT_INFO.defaultMessage)}`;
-  const quoteLabel = isAr ? "اطلب عرض سعر مجاني" : "Request Free Quote";
+  const phoneUrl = `tel:+${CONTACT_INFO.cleanPhone}`;
+  const quoteLabel = isAr ? "اطلب عرض سعر مجاني" : "Get Free Quote";
+  const phoneLabel = isAr ? "اتصل بنا" : "Call Us";
   const whatsappLabel = isAr ? "واتساب" : "WhatsApp";
 
   return (
@@ -101,7 +112,7 @@ export const FloatingActionButtons = () => {
         )}
       </AnimatePresence>
 
-      {/* Request Free Quote (hidden on quote page) + WhatsApp */}
+      {/* Request Free Quote (hidden on quote page) + Phone + WhatsApp */}
       <div className="pointer-events-auto flex items-center gap-2.5 sm:gap-3">
         {!isQuotePage && (
           <Link
@@ -113,6 +124,16 @@ export const FloatingActionButtons = () => {
             <span>{quoteLabel}</span>
           </Link>
         )}
+
+        <a
+          href={phoneUrl}
+          onClick={trackPhoneCall}
+          aria-label={phoneLabel}
+          title={phoneLabel}
+          className="inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-primary text-white border border-white/15 shadow-lg shadow-navy/25 hover:bg-primary hover:scale-105 active:scale-95 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-primary/30"
+        >
+          <Phone size={20} />
+        </a>
 
         <a
           href={whatsappUrl}
