@@ -24,7 +24,7 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
   jeddah: {
     id: "jeddah",
     slug: "jeddah",
-    nameEn: "Jeddah Branch & Operations",
+    nameEn: "Jeddah Branch ",
     nameAr: "جدة (المكتب الرئيسي)",
     roleEn: "Global Marine & Seaport Gateway",
     roleAr: "البوابة البحرية واللوجستية الدولية",
@@ -60,7 +60,7 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
   riyadh: {
     id: "riyadh",
     slug: "riyadh",
-    nameEn: "Riyadh Branch & Operations",
+    nameEn: "Riyadh Branch",
     nameAr: "فرع وعمليات الرياض",
     roleEn: "Central Logistics & Cross-Border Hub",
     roleAr: "مركز النقل البري والجوي والترحيل المركزي",
@@ -95,7 +95,7 @@ export const BRANCHES_DATA: Record<string, BranchInfo> = {
   dammam: {
     id: "dammam",
     slug: "dammam",
-    nameEn: "Dammam Branch & Operations",
+    nameEn: "Dammam Branch",
     nameAr: "فرع الدمام والمنطقة الشرقية",
     roleEn: "Arabian Gulf & Industrial Gateway",
     roleAr: "بوابة الخليج العربي والشحن الصناعي والتجاري",
