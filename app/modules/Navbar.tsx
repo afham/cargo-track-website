@@ -28,8 +28,8 @@ const NAV_KEYS: NavItem[] = [
 
 const CONTACT_INFO = {
   email: "enquiry@cargotrack.co",
-  phone: "+966 55 365 9763",
-  cleanPhone: "966553659763",
+  phone: "+966553659763",
+  cleanPhone: "+966553659763",
 };
 
 const WhatsAppIcon = ({ className = "w-4 h-4" }: { className?: string }) => (

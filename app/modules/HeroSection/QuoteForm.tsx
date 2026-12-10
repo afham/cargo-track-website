@@ -173,7 +173,7 @@ export const QuoteForm = memo(() => {
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder={t("fields.phone")}
-                className="w-full bg-white/10 border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300/70 outline-none focus:bg-white/20 focus:border-white/40 focus:ring-2 focus:ring-white/20 transition-all backdrop-blur-md"
+                className="w-full rtl:text-right bg-white/10 border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder:text-slate-300/70 outline-none focus:bg-white/20 focus:border-white/40 focus:ring-2 focus:ring-white/20 transition-all backdrop-blur-md"
               />
             </div>
             <div className="space-y-1">
