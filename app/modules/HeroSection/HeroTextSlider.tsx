@@ -74,7 +74,7 @@ export const HeroTextSlider = memo(() => {
   }, []);
 
   return (
-    <div className="max-w-[50rem] w-full flex flex-col justify-center min-h-[calc(100dvh-120px)] lg:min-h-0 py-6">
+    <div className="max-w-[50rem] mb-10 sm:mb-0 w-full flex flex-col justify-center min-h-[calc(100dvh-120px)] lg:min-h-0 py-6">
       <div className="sr-only">
         <h2>{t("srTitle")}</h2>
         <ul>
@@ -155,7 +155,7 @@ export const HeroTextSlider = memo(() => {
 
           <a
             href="/contact-us"
-            className="group flex flex-grow items-center justify-center gap-2 backdrop-blur-md bg-white/10 text-white border border-white/20 px-8 py-4 rounded-xl font-semibold text-[15px] transition-all duration-300 hover:border-white/50 hover:bg-white/20 hover:-translate-y-0.5"
+            className="group hidden sm:flex flex-grow items-center justify-center gap-2 backdrop-blur-md bg-white/10 text-white border border-white/20 px-8 py-4 rounded-xl font-semibold text-[15px] transition-all duration-300 hover:border-white/50 hover:bg-white/20 hover:-translate-y-0.5"
           >
             {t("buttons.contactUs")}
             <ArrowRight
